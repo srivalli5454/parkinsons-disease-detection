@@ -1,3 +1,1 @@
-from google.colab import files
 
-files.download("/content/drive/MyDrive/Parkinson_YOLO11_best.pt")
